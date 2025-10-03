@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Open Sans', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .bubble-button {
+    @apply rounded-bubble px-6 py-4 text-white font-bold text-lg transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-bubble;
+  }
+  
+  .category-card {
+    @apply rounded-bubble p-6 shadow-soft transition-all duration-300 hover:shadow-bubble hover:scale-105 cursor-pointer;
+  }
+  
+  .floating-element {
+    @apply animate-float;
+  }
+}
